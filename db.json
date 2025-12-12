@@ -1,0 +1,67 @@
+{
+  "expenses": [
+    {
+      "title": "asdfas",
+      "amount": 123,
+      "category": "Misc",
+      "date": "2025-12-09",
+      "id": 1
+    },
+    {
+      "title": "adsfadsf",
+      "amount": 1322,
+      "category": "Misc",
+      "date": "2025-12-09",
+      "id": 2
+    },
+    {
+      "title": "123123",
+      "amount": 123,
+      "category": "Housing",
+      "date": "2025-12-09",
+      "id": 3
+    },
+    {
+      "title": "123123",
+      "amount": 123,
+      "category": "Misc",
+      "date": "2025-12-09",
+      "id": 4
+    },
+    {
+      "title": "123123",
+      "amount": 123123,
+      "category": "Misc",
+      "date": "2025-12-09",
+      "id": 5
+    },
+    {
+      "title": "asdasd",
+      "amount": 123,
+      "category": "Transport",
+      "date": "2025-12-09",
+      "id": 6
+    },
+    {
+      "title": "asdf",
+      "amount": 232,
+      "category": "Utilities",
+      "date": "2025-12-09",
+      "id": 7
+    },
+    {
+      "title": "sdasd",
+      "amount": 123,
+      "category": "Entertainment",
+      "date": "2025-12-09",
+      "id": 8
+    },
+    {
+      "title": "qweqwe",
+      "amount": 123,
+      "category": "Misc",
+      "date": "2025-12-09",
+      "id": 9
+    }
+  ]
+}
